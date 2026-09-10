@@ -2,6 +2,9 @@
 
 **Studio AI Translation** is a modern Android application leveraging Artificial Intelligence to automatically dub and translate videos into multiple languages. Users can upload local video files or paste direct **YouTube** links to generate natural-sounding voiceovers with real-time session tracking.
 
+🔗 **Live on Google Play**  
+https://play.google.com/store/apps/details?id=com.a2004256_ahmedmohamed.studioaitranslation
+
 ---
 
 ## ✨ Key Features
